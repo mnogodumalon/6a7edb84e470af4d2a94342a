@@ -1,0 +1,15 @@
+{
+  "UebungenDialog.tsx": {
+    "name": "z. B. Liegestützen",
+    "muskelgruppe": "Wähle eine Muskelgruppe",
+    "beschreibung": "Anleitung, Varianten, Tipps..."
+  },
+  "TrainingserfassungDialog.tsx": {
+    "datum": "Wann trainierst du?",
+    "uebung": "Welche Übung?",
+    "satz_nummer": "z. B. 1",
+    "gewicht_kg": "z. B. 20",
+    "wiederholungen": "z. B. 10",
+    "notiz": "Bemerkungen zum Satz..."
+  }
+}

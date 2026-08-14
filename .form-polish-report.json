@@ -1,0 +1,16 @@
+{
+  "entities": {
+    "Übungen": {
+      "placeholders_set": 3,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdatenverwaltung für Fitnessübungen — Textfeld (name), statisches Lookup (muskelgruppe aus 8 Optionen), Textarea (beschreibung). Keine Zahlenfelder, keine Datenfelder, keine Applookup-Ziele mit Preisen. Keine Dauer-/Kosten-Berechnung möglich."
+    },
+    "Trainingserfassung": {
+      "placeholders_set": 6,
+      "defaults_keys": ["datum", "satz_nummer", "wiederholungen"],
+      "computed_keys": [],
+      "reason": "Trainingslog-Erfassung mit Zeitstempel und Metriken (Gewicht, Wiederholungen, Satznummer). Applookup auf Übungen hat kein Preis-Target. Kein Datumspaar für Dauer-Berechnung. Gewicht × Wiederholungen ist physikalisches Volume, nicht ein Standard-Geschäftsfeld — Ziel-Backend-Feld dafür nicht erkennbar. Keine Aggregate möglich."
+    }
+  }
+}
