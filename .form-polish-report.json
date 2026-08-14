@@ -1,0 +1,16 @@
+{
+  "entities": {
+    "Übungen": {
+      "placeholders_set": 3,
+      "defaults_keys": ["muskelgruppe"],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten für Fitness-Übungen — keine number-Felder, keine Preis-Lookups, keine Datumspaare, keine Berechnung möglich. Default auf Brust (häufigste Muskelgruppe) verbessert die UX."
+    },
+    "Trainingserfassung": {
+      "placeholders_set": 6,
+      "defaults_keys": ["datum", "satz_nummer"],
+      "computed_keys": ["_trainings_volume_kg"],
+      "reason": "Trainingserfassung mit vier Number-Feldern (satz_nummer, gewicht_kg, wiederholungen) und applookup auf Übungen. Volume-Berechnung (Gewicht × Wiederholungen) ist Standard-Fitness-KPI und wird als virtueller berechneter Eintrag ausgegeben."
+    }
+  }
+}

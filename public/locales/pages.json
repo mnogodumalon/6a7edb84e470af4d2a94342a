@@ -1,0 +1,36 @@
+{
+  "pages": {
+    "en": {
+      "(letztes Mal: {0} kg × {1})": "(last time: {0} kg × {1})",
+      "Diese Woche": "This Week",
+      "Eintrag": "Entry",
+      "Erste Übung anlegen": "Create First Exercise",
+      "Gespeichert!": "Saved!",
+      "Heute": "Today",
+      "Heutige Sätze": "Today's Sets",
+      "Mindestens 2 Trainingstage benötigt": "At least 2 training days required",
+      "Neu": "New",
+      "Noch kein Training heute — leg los!": "No workout yet today — get started!",
+      "Noch keine Daten für diese Übung": "No data yet for this exercise",
+      "Noch keine Übungen angelegt": "No exercises created yet",
+      "Noch keine Übungen vorhanden": "No exercises available yet",
+      "Satz {0} erfasst": "Set {0} logged",
+      "Satz {0} speichern": "Save Set {0}",
+      "Schnellerfassung": "Quick Log",
+      "Schritt 1 — Übung wählen": "Step 1 — Choose Exercise",
+      "Schritt 2 — Satz {0}": "Step 2 — Set {0}",
+      "Speichert…": "Saving…",
+      "Stärkefortschritt": "Strength Progress",
+      "Sätze gesamt": "Total Sets",
+      "Trainings-Heatmap": "Training Heatmap",
+      "Viel": "High",
+      "Wenig": "Low",
+      "{0} Sätze": "{0} Sets",
+      "{0} Sätze heute · {1} Übungen": "{0} sets today · {1} exercises",
+      "Übung auswählen um Fortschritt zu sehen": "Select an exercise to view progress",
+      "Übung wählen → Gewicht & Wiederholungen → Satz speichern": "Choose exercise → Weight & reps → Save set",
+      "Übungen": "Exercises"
+    }
+  },
+  "v": 1
+}
